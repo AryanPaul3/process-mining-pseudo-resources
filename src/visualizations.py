@@ -1,7 +1,7 @@
 """
 visualizations.py
 =================
-Academic-quality visualizations for the pseudo-resource mining pipeline.
+Visualizations for the pseudo-resource mining pipeline.
 
 Plots produced:
   1. Fragmentation Heatmap
