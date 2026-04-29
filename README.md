@@ -13,10 +13,10 @@ This repository contains the full implementation for the paper:
 Many real-world event logs lack explicit resource attributes (`org:resource`), making organizational process mining infeasible. This project presents a fully automated pipeline that infers **pseudo-resources** — behaviorally coherent trace groups — using only activity names and timestamps.
 
 The pipeline:
-1. Mines a Petri net to discover causal activity pairs
-2. Constructs dual feature vectors (Activity Vector + Max Timing Vector) per trace
-3. Clusters traces using DBSCAN on L2-normalized feature space
-4. Evaluates per-cluster process models using original and cross-evaluation conformance metrics
+1. Mines a Petri net to discover causal activity pairs.
+2. Constructs dual feature vectors (Activity Vector + Max Timing Vector) per trace.
+3. Clusters traces using DBSCAN on L2-normalized feature space.
+4. Evaluates per-cluster process models using original and cross-evaluation conformance metrics.
 
 ---
 
