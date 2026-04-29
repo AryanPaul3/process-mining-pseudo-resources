@@ -1,11 +1,6 @@
 # Multi-Perspective Process Mining Without Resource Logs
 ### Inferring Pseudo-Resources via Behavioral Clustering
 
-[![Python](https://img.shields.io/badge/Python-3.8%2B-blue.svg)](https://www.python.org/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![PM4Py](https://img.shields.io/badge/PM4Py-2.7%2B-green.svg)](https://pm4py.fit.fraunhofer.de/)
-[![scikit-learn](https://img.shields.io/badge/scikit--learn-1.3%2B-orange.svg)](https://scikit-learn.org/)
-
 ---
 
 ## Overview
@@ -72,7 +67,7 @@ The following publicly available benchmark event logs were used. Download them a
 
 **1. Clone the repository**
 ```bash
-git clone https://github.com/<your-username>/process-mining-pseudo-resources.git
+git clone https://github.com/AryanPaul3/process-mining-pseudo-resources.git
 cd process-mining-pseudo-resources
 ```
 
@@ -145,29 +140,6 @@ The pipeline automatically generates the following plots:
 | `min_pts` | 5–100 | Minimum samples for a dense region (tuned per dataset) |
 
 Parameters were selected via grid search over `ε ∈ {0.03, 0.05, 0.1, 0.3, 0.4, 0.5}` and `min_samples ∈ {3, 5, 10, 50, 100, 200}`.
-
----
-
-## Citation
-
-If you use this code in your research, please cite:
-
-```bibtex
-@inproceedings{kumari2024pseudoresource,
-  title     = {Multi-Perspective Process Mining Without Resource Logs:
-               Inferring Pseudo-Resources via Behavioral Clustering},
-  author    = {Kumari, Kajal and Paul, Aryan},
-  booktitle = {Proceedings of the IEEE International Conference},
-  year      = {2024},
-  institution = {Indian Institute of Information Technology, Allahabad}
-}
-```
-
----
-
-## License
-
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
 
 ---
 
